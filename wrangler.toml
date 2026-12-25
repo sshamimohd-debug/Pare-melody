@@ -6,4 +6,4 @@ workers_dev = true
 [[d1_databases]]
 binding = "DB"
 database_name = "pare-registration-db"
-database_id = "YAHAN_DATABASE_ID_DALEIN"
+database_id = "6da8fd4a-9221-4c06-a8da-edc6e3fe7209"
