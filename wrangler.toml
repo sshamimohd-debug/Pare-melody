@@ -1,0 +1,9 @@
+name = "pare-registration"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pare-registration-db"
+database_id = "YAHAN_DATABASE_ID_DALEIN"
